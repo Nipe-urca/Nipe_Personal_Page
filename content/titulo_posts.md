@@ -4,6 +4,9 @@ output: html_document
 buildDrafts: true
 ---
 
+# [Alerta de publicação em periódico](/2026/12/30/alerta-de-publicação-em-periódico/)
+
+
 # [Preço das frutas arrefece, mas as hortaliças mantém a tendência crescente](/2026/12/21/preço-das-frutas-arrefece-mas-as-hortaliças-mantém-a-tendência-crescente/)
 
 
